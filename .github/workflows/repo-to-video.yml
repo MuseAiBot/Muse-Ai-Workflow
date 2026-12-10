@@ -1,0 +1,13 @@
+name: Repo to Video
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Repo name'
+        required: true
+jobs:
+  script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Draft video script
+        run: echo "Draft hook, three beats, call to action, and shot list for ${{ inputs.repo }} - script only, no recording."
