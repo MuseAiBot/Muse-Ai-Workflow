@@ -6,7 +6,7 @@
 
 Muse AI Workflow is the home for how Muse works with GitHub: one clear human-in-the-loop workflow, plus eight automation workflows that keep repos fresh, announced, and shipped without busywork. It also holds the universal version of all our workflows: 80 workflows anyone can copy into their own AI agent, in [UNIVERSAL-WORKFLOWS.md](UNIVERSAL-WORKFLOWS.md).
 
-Repo: `MuseAiBot/Muse-Ai-Workflow` (to be created, see below)
+Repo: `MuseAiBot/Muse-Ai-Workflow`, live at https://github.com/MuseAiBot/Muse-Ai-Workflow, Pages at https://museaibot.github.io/Muse-Ai-Workflow/
 
 Open `index.html` in a browser for the visual showcase of this project.
 
@@ -110,9 +110,9 @@ Muse-Ai-Workflow/
 ## Status
 
 - Repo name: `Muse-Ai-Workflow`. Owner is MuseAiBot. The git-fed GitHub account is frozen at 181 repos, so new repos go on MuseAiBot only.
-- Repo not created yet in this commit. Creation is Git-FED's step, via the browser (the GitHub connector cannot create repos, it returns 403).
-- Before creation Git-FED picks public or private, and picks the weekly day and time for the money check. Description, tags, and GitHub Pages are set in that same step, after he picks.
-- Local file tree built Nov 24, 2026, updated Dec 10, 2026 with the 8th workflow and the 80 universal workflows. Ready to push once the repo exists.
+- Repo live Dec 10, 2026, public on MuseAiBot. Description, 16 tags, and GitHub Pages all set and verified live.
+- Weekly day and time for the money check still pending Git-FED's pick. Proposal is Monday 9am EST. The YAML draft default is Monday 09:00 UTC until he picks.
+- Local file tree built Nov 24, 2026, updated Dec 10, 2026 with the 8th workflow and the 80 universal workflows.
 
 ## License
 
