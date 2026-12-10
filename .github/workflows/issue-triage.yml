@@ -1,0 +1,12 @@
+name: Issue Triage
+on:
+  issues:
+    types: [opened]
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Label and ask for detail
+        run: echo "Label new issue and ask for missing detail - never auto-close."
