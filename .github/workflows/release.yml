@@ -1,0 +1,14 @@
+name: Release
+on:
+  push:
+    tags:
+      - 'v*'
+jobs:
+  draft-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draft release notes
+        run: echo "Draft release notes from commits since last tag - publish only on Git-FED approval."
