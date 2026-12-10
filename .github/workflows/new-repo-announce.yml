@@ -1,0 +1,14 @@
+name: New Repo Announce
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Repo name'
+        required: true
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draft announcement
+        run: echo "Draft an announcement for ${{ inputs.repo }} - no posting, draft only."
