@@ -1,0 +1,11 @@
+name: Star Milestones
+on:
+  schedule:
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check stars
+        run: echo "Check star count, draft a note at 10/25/50/100/250/500/1000 - no posting."
