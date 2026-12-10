@@ -1,0 +1,52 @@
+name: Weekly Money Check
+on:
+  schedule:
+    # Draft default: Mondays 09:00 UTC. Git-FED picks the final day and time.
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+jobs:
+  money-check:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draft weekly money report
+        run: |
+          cat > weekly-money-report-DRAFT.md <<'EOF'
+          # Weekly Money Report (DRAFT - needs Git-FED review)
+
+          ## Shop sales
+          - FedPromptly shop sales this week:
+          - Best seller:
+
+          ## Fanvue and DeviantArt
+          - Fanvue this week:
+          - DeviantArt this week:
+
+          ## Balances
+          - Chime:
+          - Bank of America checking:
+          - Bank of America savings:
+
+          ## What pays
+          - What paid the most this week:
+          - What to push next week:
+
+          ## Notes
+          - Draft only. Nothing here was posted, published, paid, or moved.
+          EOF
+      - name: Open draft issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('weekly-money-report-DRAFT.md', 'utf8');
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: '[DRAFT] Weekly money report',
+              body: body,
+              labels: ['draft', 'money']
+            });
