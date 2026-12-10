@@ -1,0 +1,12 @@
+name: README Freshness
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Flag stale README
+        run: echo "Flag README.md files not updated in 30 days - issue only, no rewrite."
