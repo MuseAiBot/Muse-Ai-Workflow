@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muse AI Workflow | The Workflow Git-FED Uses</title>
+<meta name="description" content="Muse AI Workflow: clone locally, edit locally, hand Git-FED the diff, he PRs it. Plus eight automation workflows and 80 universal workflows for every repo.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0b1026; color: #f2f4ff; line-height: 1.6; }
+  header { background: linear-gradient(135deg, #6c2bff, #00c2ff 55%, #ffb300); padding: 56px 20px 40px; text-align: center; }
+  header h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.1; }
+  header p { max-width: 720px; margin: 16px auto 0; font-size: 1.15rem; color: #fff; }
+  .hero-img { width: 100%; max-width: 980px; display: block; margin: -8px auto 0; border-radius: 0 0 18px 18px; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+  h2 { font-size: 1.7rem; margin: 40px 0 14px; }
+  h3 { margin: 18px 0 6px; }
+  .rule { background: #ff3d71; color: #fff; border-radius: 14px; padding: 22px; font-size: 1.15rem; font-weight: 700; text-align: center; margin: 28px 0; }
+  .money { background: linear-gradient(135deg, #ffb300, #ff3d71); color: #0b1026; border-radius: 14px; padding: 22px; margin: 28px 0; }
+  .money h2 { margin-top: 0; color: #0b1026; }
+  .money p { color: #0b1026; }
+  .money code { background: #0b1026; color: #ffd166; }
+  .universal { background: #171d3d; border: 2px solid #2a3468; border-radius: 14px; padding: 22px; margin: 28px 0; }
+  .universal h2 { margin-top: 0; }
+  .universal .big { font-size: 2.4rem; font-weight: 800; color: #00c2ff; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 18px 0; }
+  .step { background: #171d3d; border: 2px solid #2a3468; border-radius: 14px; padding: 18px; }
+  .step b { display: block; font-size: 2rem; color: #00c2ff; }
+  .step:nth-child(2) b { color: #ffb300; }
+  .step:nth-child(3) b { color: #ff3d71; }
+  .step:nth-child(4) b { color: #2ee6a8; }
+  img.diagram, img.showcase { width: 100%; border-radius: 14px; margin: 14px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .card { border-radius: 14px; padding: 18px; color: #0b1026; }
+  .card h3 { margin-top: 0; }
+  .card:nth-child(1) { background: #00c2ff; }
+  .card:nth-child(2) { background: #ffb300; }
+  .card:nth-child(3) { background: #ff8fb0; }
+  .card:nth-child(4) { background: #2ee6a8; }
+  .card:nth-child(5) { background: #c99cff; }
+  .card:nth-child(6) { background: #ffd166; }
+  .card:nth-child(7) { background: #7ee0ff; }
+  .card:nth-child(8) { background: #ff5d8f; color: #fff; }
+  .card:nth-child(8) code { background: #0b1026; color: #ffd166; }
+  pre { background: #171d3d; border-radius: 12px; padding: 18px; overflow-x: auto; font-size: .9rem; margin: 14px 0; }
+  a { color: #7ee0ff; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0; }
+  .btn { display: inline-block; background: #fff; color: #0b1026; font-weight: 800; padding: 12px 20px; border-radius: 999px; text-decoration: none; }
+  .btn.ghost { background: transparent; color: #fff; border: 2px solid #fff; }
+  footer { text-align: center; color: #9aa3c7; padding: 0 20px 40px; }
+  code { background: #171d3d; padding: 2px 6px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Muse AI Workflow</h1>
+  <p>The workflow Git-FED actually uses, written down so every repo runs the same way. One clear human-in-the-loop workflow, plus eight automations that keep repos fresh without busywork, and 80 universal workflows anyone can copy.</p>
+  <div class="btns" style="justify-content:center">
+    <a class="btn" href="README.md">Read the README</a>
+    <a class="btn ghost" href="WORKFLOW.md">The workflow we use</a>
+  </div>
+</header>
+<img class="hero-img" src="assets/hero.webp" alt="Muse AI Workflow hero art">
+
+<main>
+  <div class="rule">Zero GitHub writes from Muse, ever. Muse clones locally, edits locally, hands Git-FED the diff. Git-FED PRs it himself.</div>
+
+  <h2>The workflow we use</h2>
+  <p>Set by Git-FED and tested Oct 11-12, 2026. Full detail in <a href="WORKFLOW.md">WORKFLOW.md</a>.</p>
+  <img class="diagram" src="assets/workflow-diagram.webp" alt="Four-step workflow diagram">
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Clone locally</h3><p>Muse clones the public repo to the local workspace. No fork from Muse, no edit on github.com.</p></div>
+    <div class="step"><b>2</b><h3>Edit locally</h3><p>One clear improvement at a time, in the local clone only. No credentials, no payments touched.</p></div>
+    <div class="step"><b>3</b><h3>Hand over the diff</h3><p>Git-FED sees exactly what changed, file by file. He decides what ships.</p></div>
+    <div class="step"><b>4</b><h3>Git-FED PRs it</h3><p>He applies the diff and opens the pull request himself. He is the only one who pushes.</p></div>
+  </div>
+
+  <div class="money">
+    <h2>Money: the weekly money check</h2>
+    <p>There is always something money related in this repo. The new workflow being tested is the <strong>weekly money check</strong>. Once a week it drafts a money report covering shop sales, Fanvue and DeviantArt, balances, and what pays best that week, then opens it as a draft issue. Draft only. It never posts, publishes, pays, or moves money. The weekly day and time are a draft default. Git-FED picks the final day and time before it goes live.</p>
+    <p><code>weekly-money-check.yml</code> | Doc: <a href="docs/workflows/weekly-money-check.md" style="color:#0b1026; font-weight:700;">docs/workflows/weekly-money-check.md</a></p>
+  </div>
+
+  <h2>The 8 automation workflows</h2>
+  <p>The seven ideas from Nov 20, 2026, plus the new weekly money check added Dec 10, 2026. Git-FED picks which go in first. None of them post, publish, or pay without his go for that action.</p>
+  <img class="showcase" src="assets/showcase.webp" alt="Eight workflow cards showcase">
+  <div class="grid">
+    <div class="card"><h3>1. New-repo announce</h3><p>Drafts the announcement for a new repo in three lengths. Draft only, never posts.</p><p><code>new-repo-announce.yml</code></p></div>
+    <div class="card"><h3>2. Star milestones</h3><p>Celebrates 10, 25, 50, 100, 250, 500, and 1000 stars with a draft note.</p><p><code>star-milestones.yml</code></p></div>
+    <div class="card"><h3>3. Dead-link sweep</h3><p>Weekly check of every link in README and docs. Opens one issue with the dead ones.</p><p><code>dead-link-sweep.yml</code></p></div>
+    <div class="card"><h3>4. README freshness</h3><p>Flags a README not updated in 30 days. Issue only, no rewrite.</p><p><code>readme-freshness.yml</code></p></div>
+    <div class="card"><h3>5. Issue triage</h3><p>Labels new issues and asks for the missing detail. Never auto-closes.</p><p><code>issue-triage.yml</code></p></div>
+    <div class="card"><h3>6. Release</h3><p>Drafts release notes from commits when Git-FED tags a version. Publish is his call.</p><p><code>release.yml</code></p></div>
+    <div class="card"><h3>7. Repo-to-video</h3><p>Turns a repo into a video script: hook, three beats, call to action, shot list.</p><p><code>repo-to-video.yml</code></p></div>
+    <div class="card"><h3>8. Weekly money check</h3><p>NEW, being tested. Drafts the weekly money report: shop sales, Fanvue and DeviantArt, balances, what pays. Draft issue only, never posts or pays.</p><p><code>weekly-money-check.yml</code></p></div>
+  </div>
+
+  <div class="universal">
+    <h2>The 80 universal workflows</h2>
+    <p class="big">80 workflows. One file. Anyone can use them.</p>
+    <p><a href="UNIVERSAL-WORKFLOWS.md">UNIVERSAL-WORKFLOWS.md</a> is the universal version of all our workflows, built Nov 27, 2026 from 211 scheduled jobs. Every entry is written so anyone can copy it into their own AI agent, with no personal accounts and no private details. Nothing in that file posts, publishes, pays, or deletes anything on its own. It is a list only.</p>
+  </div>
+
+  <h2>File tree</h2>
+<pre>Muse-Ai-Workflow/
+├── README.md
+├── WORKFLOW.md
+├── UNIVERSAL-WORKFLOWS.md
+├── index.html
+├── LICENSE
+├── .gitignore
+├── assets/ hero.webp, workflow-diagram.webp, showcase.webp
+├── .github/workflows/  8 workflow files
+├── docs/workflows/     8 workflow docs
+└── examples/            example-repo-checklist.md</pre>
+
+  <h2>How to use it</h2>
+  <p>1. Read <a href="WORKFLOW.md">WORKFLOW.md</a>. 2. Pick one automation workflow. 3. Copy its <code>.yml</code> into your repo. 4. Read its doc first. 5. Show Git-FED the diff, he PRs it.</p>
+
+  <h2>Status</h2>
+  <p>Repo name: <strong>Muse-Ai-Workflow</strong>. Owner is MuseAiBot. The git-fed GitHub account is frozen at 181 repos, so new repos go on MuseAiBot only. Repo creation is Git-FED's step, in the browser, because the GitHub connector cannot create repos. Before creation he picks public or private, and the weekly day and time for the money check. Description, tags, and GitHub Pages are set in that same step.</p>
+</main>
+<footer>Muse AI Workflow, Git-FED / Muse3, MIT License</footer>
+</body>
+</html>
