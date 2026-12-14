@@ -142,3 +142,8 @@ MIT, see [LICENSE](LICENSE).
 
 If a silent video ships again, the workflow was not used.
 <!-- YOUFLOW1-CURRENT-END -->
+
+## README banner rule (Git-FED, 2026-12-14)
+
+Never use capsule render banners again, in any repo. No badges, no banners.
+README images are real JPG or PNG images only, plural, committed in the repo.
