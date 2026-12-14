@@ -147,3 +147,6 @@ If a silent video ships again, the workflow was not used.
 
 Never use capsule render banners again, in any repo. No badges, no banners.
 README images are real JPG or PNG images only, plural, committed in the repo.
+
+## Leo and Spider-Man memes (Git-FED Dec 14, 2026)
+Leo and Spider-Man memes are allowed WITH NO SOUND, NO FADE, hard in and out, his voice keeps going underneath. Silent meme only, never meme audio, never fading a meme in or out. Appropriate timing, joke already there.
